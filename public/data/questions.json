@@ -1,5 +1,37 @@
 [
   {
+    "guid": "5ea1182a-ec60-11f1-bdea-4faf27402df4",
+    "title": "Fun Facts About Rapa Nui/Easter Island",
+    "pubDate": "Mon, 30 Nov 2026 08:10:00 -0000",
+    "durationSec": 1011,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/5ea1182a-ec60-11f1-bdea-4faf27402df4/image/669e8be9ea5064c5ec0abdab3bc70f81.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML4415279839.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-rapa-nui-easter-island/id1810507693?i=1000804821407&uo=4",
+    "category": "Geography",
+    "cueSeconds": 165,
+    "question": "What specific quantity of miles west of is noted in the episode on Rapa Nui/Easter Island?",
+    "options": [
+      "Single miles west of",
+      "Seventeen miles west of",
+      "2,100 miles west of",
+      "Over 400 miles west of"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rapa Nui, widely known as Easter Island, is a remote volcanic island in the southeast Pacific Ocean located more than 2,100 miles west of mainland Chile and over 1,200 miles from its nearest inhabited neighbor, Pitcairn Island. Because of this extreme isolation, astronauts passing overhead on the International Space Station are sometimes closer to the island than any other humans on Earth.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "In what year did a key historical milestone in rapa nui/easter island take place?",
+      "options": [
+        "1698",
+        "1741",
+        "1764",
+        "1722"
+      ],
+      "correctIndex": 3,
+      "explanation": "Skilled Polynesian voyagers first reached this 63-square-mile landmass around 1200 CE in double-hulled wooden canoes, navigating open ocean by reading the stars, ocean swells, shifting winds, and seabirds centuries before Dutch explorer Jacob Roggeveen arrived on Easter Sunday in 1722. The island is famous around the world for its towering moai statues, true monoliths chiseled from single blocks of volcanic rock at the Rano Raraku quarry."
+    }
+  },
+  {
     "guid": "ae0eab16-e9b8-11f1-96ef-471dd5d6f840",
     "title": "Fun Facts About Jimothy",
     "pubDate": "Fri, 27 Nov 2026 08:10:00 -0000",
