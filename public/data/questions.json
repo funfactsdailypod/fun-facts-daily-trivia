@@ -1,5 +1,37 @@
 [
   {
+    "guid": "9b592d82-ed34-11f1-9a27-cb5ef2b68cc1",
+    "title": "Fun Facts About Greek Mythology",
+    "pubDate": "Tue, 01 Dec 2026 08:10:00 -0000",
+    "durationSec": 920,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/9b592d82-ed34-11f1-9a27-cb5ef2b68cc1/image/16488cce5a6e9d8219682a0e5716e2cb.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9358068759.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-greek-mythology/id1810507693?i=1000805012425&uo=4",
+    "category": "History",
+    "cueSeconds": 165,
+    "question": "Where is Greek Mythology located?",
+    "options": [
+      "Crete",
+      "Reykjavik, Iceland",
+      "Geneva, Switzerland",
+      "Baffin Island, Canada"
+    ],
+    "correctIndex": 0,
+    "explanation": "Greek myths also introduced early ideas of automata, or self-moving machines, including the blacksmith god Hephaestus crafting self-rolling tripods fitted with gold wheels and the bronze giant Talos patrolling the island of Crete to protect Europa. Even the famous phrase \"Pandora's box\" stems from a 1508 translation shift, since ancient Greek accounts actually described Pandora opening a large ceramic storage jar called a pithos before Dutch scholar Erasmus of Rotterdam swapped it for the Latin word for box.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "In what year did a key historical milestone in greek mythology take place?",
+      "options": [
+        "1484",
+        "1527",
+        "1550",
+        "1508"
+      ],
+      "correctIndex": 3,
+      "explanation": "Even the famous phrase \"Pandora's box\" stems from a 1508 translation shift, since ancient Greek accounts actually described Pandora opening a large ceramic storage jar called a pithos before Dutch scholar Erasmus of Rotterdam swapped it for the Latin word for box. The influence of Greek mythology still shows up every day in modern medicine, human anatomy, and English vocabulary."
+    }
+  },
+  {
     "guid": "5ea1182a-ec60-11f1-bdea-4faf27402df4",
     "title": "Fun Facts About Rapa Nui/Easter Island",
     "pubDate": "Mon, 30 Nov 2026 08:10:00 -0000",
