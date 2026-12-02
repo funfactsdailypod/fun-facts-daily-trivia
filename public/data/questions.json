@@ -1,5 +1,37 @@
 [
   {
+    "guid": "940b54be-edfd-11f1-a148-53027a699e14",
+    "title": "Fun Facts About Trains",
+    "pubDate": "Wed, 02 Dec 2026 08:10:00 -0000",
+    "durationSec": 1344,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/940b54be-edfd-11f1-a148-53027a699e14/image/14cb98e1702e5157dbc1f7b58195849b.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3825178505.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "category": "History",
+    "cueSeconds": 165,
+    "question": "What specific quantity of railroad track gauge is noted in the episode on Trains?",
+    "options": [
+      "Single railroad track gauge",
+      "Seventeen railroad track gauge",
+      "5-inch railroad track gauge",
+      "Over 400 railroad track gauge"
+    ],
+    "correctIndex": 2,
+    "explanation": "While a popular myth claims that the standard 4-foot-8.5-inch railroad track gauge came from ancient Roman war chariots, English railway pioneer George Stephenson actually established it in 1830 by adding half an inch of clearance to northern English coal mine wagonways. Even the hardware on modern trains has unexpected roots and mechanics.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "In what year did a key historical milestone in trains take place?",
+      "options": [
+        "1806",
+        "1849",
+        "1872",
+        "1830"
+      ],
+      "correctIndex": 3,
+      "explanation": "While a popular myth claims that the standard 4-foot-8.5-inch railroad track gauge came from ancient Roman war chariots, English railway pioneer George Stephenson actually established it in 1830 by adding half an inch of clearance to northern English coal mine wagonways. Even the hardware on modern trains has unexpected roots and mechanics."
+    }
+  },
+  {
     "guid": "9b592d82-ed34-11f1-9a27-cb5ef2b68cc1",
     "title": "Fun Facts About Greek Mythology",
     "pubDate": "Tue, 01 Dec 2026 08:10:00 -0000",
