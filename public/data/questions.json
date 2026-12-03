@@ -1,5 +1,37 @@
 [
   {
+    "guid": "bdb07d72-eeba-11f1-b1ac-6f972c43d5bf",
+    "title": "Fun Facts About JELL-O",
+    "pubDate": "Thu, 03 Dec 2026 08:10:00 -0000",
+    "durationSec": 802,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/bdb07d72-eeba-11f1-b1ac-6f972c43d5bf/image/b66ff8bd86ddd28dc679540b91576c70.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3016096766.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "category": "Foods",
+    "cueSeconds": 165,
+    "question": "In what year did a key historical milestone in jell-o take place?",
+    "options": [
+      "1821",
+      "1845",
+      "1864",
+      "1887"
+    ],
+    "correctIndex": 1,
+    "explanation": "In 1845, New York industrialist Peter Cooper received the first U.S. patent for a powdered gelatin dessert, though home cooks in that era were not used to packaged convenience foods. More than fifty years later, in 1897, a carpenter named Pearl Wait developed a fruit-flavored gelatin mix in LeRoy, New York, and his wife, May Wait, gave the dessert its famous Jell-O name.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "Who created or patented the a fruit-flavored gelatin mix in Le?",
+      "options": [
+        "Pearl Wait",
+        "Michael Faraday",
+        "Thomas Edison",
+        "Antoine Lavoisier"
+      ],
+      "correctIndex": 0,
+      "explanation": "More than fifty years later, in 1897, a carpenter named Pearl Wait developed a fruit-flavored gelatin mix in LeRoy, New York, and his wife, May Wait, gave the dessert its famous Jell-O name. After sales stalled, Wait sold the formula and trademark to his neighbor, Orator Francis Woodward, for $450 in 1899."
+    }
+  },
+  {
     "guid": "940b54be-edfd-11f1-a148-53027a699e14",
     "title": "Fun Facts About Trains",
     "pubDate": "Wed, 02 Dec 2026 08:10:00 -0000",
