@@ -1,5 +1,37 @@
 [
   {
+    "guid": "755b8ad6-ef86-11f1-b4cb-b712e4557c18",
+    "title": "Fun Facts About Fiona the Hippo",
+    "pubDate": "Fri, 04 Dec 2026 08:10:00 -0000",
+    "durationSec": 946,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/755b8ad6-ef86-11f1-b4cb-b712e4557c18/image/4a0c36054ff8c949bce724b3a911f2bb.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8000515665.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-fiona-the-hippo/id1810507693?i=1000805646556&uo=4",
+    "category": "Foods",
+    "cueSeconds": 165,
+    "question": "What specific quantity of weeks prematurely on is noted in the episode on Fiona the Hippo?",
+    "options": [
+      "Single weeks prematurely on",
+      "Seventeen weeks prematurely on",
+      "Six weeks prematurely on",
+      "Over 400 weeks prematurely on"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fiona the hippo captured hearts around the world after being born six weeks prematurely on January 24, 2017, at the Cincinnati Zoo and Botanical Garden. Weighing just 29 pounds, or about 13 kilograms, compared to the typical 55 to 120 pounds of a full-term calf, she became the smallest Nile hippopotamus ever to survive.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "In what year did a key historical milestone in fiona the hippo take place?",
+      "options": [
+        "1993",
+        "2036",
+        "2059",
+        "2017"
+      ],
+      "correctIndex": 3,
+      "explanation": "Fiona the hippo captured hearts around the world after being born six weeks prematurely on January 24, 2017, at the Cincinnati Zoo and Botanical Garden. Weighing just 29 pounds, or about 13 kilograms, compared to the typical 55 to 120 pounds of a full-term calf, she became the smallest Nile hippopotamus ever to survive."
+    }
+  },
+  {
     "guid": "bdb07d72-eeba-11f1-b1ac-6f972c43d5bf",
     "title": "Fun Facts About JELL-O",
     "pubDate": "Thu, 03 Dec 2026 08:10:00 -0000",
