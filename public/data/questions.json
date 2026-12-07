@@ -1,5 +1,37 @@
 [
   {
+    "guid": "7f7fc998-f1eb-11f1-b814-5345eec3d5ff",
+    "title": "Fun Facts About Vikings",
+    "pubDate": "Mon, 07 Dec 2026 08:10:00 -0000",
+    "durationSec": 1011,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/7f7fc998-f1eb-11f1-b814-5345eec3d5ff/image/778c931ee1a3bbfb9c088f6aaeea8ee1.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML4674632830.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-vikings/id1810507693?i=1000806133708&uo=4",
+    "category": "History",
+    "cueSeconds": 165,
+    "question": "In what year did a key historical milestone in vikings take place?",
+    "options": [
+      "1876",
+      "1852",
+      "1895",
+      "1918"
+    ],
+    "correctIndex": 0,
+    "explanation": "Archaeological finds like Norway's 10th-century Gjermundbu helmet show they wore simple rounded iron caps with eye guards, while the horned look was actually popularized in 1876 by costume designer Carl Emil Doepler for Richard Wagner's opera cycle. Much of what is known about the Viking Age comes from Icelandic sagas, a word rooted in the Old Norse verb segja , meaning to tell, which preserved oral histories of voyages, laws, poetry, and biographies on calfskin parchment.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "What specific quantity of gokstad ship is noted in the episode on Vikings?",
+      "options": [
+        "Single Gokstad ship",
+        "78-foot Gokstad ship",
+        "Seventeen Gokstad ship",
+        "Over 400 Gokstad ship"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using flexible, shallow-draft clinker-built vessels like the 78-foot Gokstad ship, Norse crews crossed open oceans and navigated far up inland rivers. Their journeys reached North America nearly 500 years before Christopher Columbus, as described in accounts of Leif Erikson's expeditions to Vinland and confirmed by a Norse outpost at L'Anse aux Meadows in Newfoundland, where tree-ring carbon dating from a 993 CE solar storm pinpointed Viking woodcutting to the exact year 1021 CE."
+    }
+  },
+  {
     "guid": "755b8ad6-ef86-11f1-b4cb-b712e4557c18",
     "title": "Fun Facts About Fiona the Hippo",
     "pubDate": "Fri, 04 Dec 2026 08:10:00 -0000",
