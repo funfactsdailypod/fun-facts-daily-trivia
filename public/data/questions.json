@@ -1,5 +1,37 @@
 [
   {
+    "guid": "ad7aa730-f2a6-11f1-a0bb-239e5a04174f",
+    "title": "Fun Facts About Andy Warhol",
+    "pubDate": "Tue, 08 Dec 2026 08:10:00 -0000",
+    "durationSec": 997,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/ad7aa730-f2a6-11f1-a0bb-239e5a04174f/image/3f5976970abd8ba3d0f6b4e9ee3e8580.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3202748564.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-andy-warhol/id1810507693?i=1000806335821&uo=4",
+    "category": "Art",
+    "cueSeconds": 165,
+    "question": "In what year did a key historical milestone in andy warhol take place?",
+    "options": [
+      "1904",
+      "1928",
+      "1947",
+      "1970"
+    ],
+    "correctIndex": 1,
+    "explanation": "Born Andrew Warhola in Pittsburgh in 1928, he spent months recovering in bed from Sydenham's chorea as a child, passing the time by drawing, reading magazines, and collecting signed photos of Hollywood actors. After studying design at what is now Carnegie Mellon University, he moved to New York City, where a 1949 print typo in Glamour magazine accidentally dropped the last letter from his surname.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "What specific quantity of decades until researchers is noted in the episode on Andy Warhol?",
+      "options": [
+        "Three decades until researchers",
+        "Single decades until researcher",
+        "Seventeen decades until researchers",
+        "Over 400 decades until researchers"
+      ],
+      "correctIndex": 0,
+      "explanation": "He continued experimenting with digital art on floppy disks that sat unreadable for nearly three decades until researchers and museum curators recovered 28 lost works in 2014. Away from his studio, Warhol regularly shopped at New York flea markets and estate sales, assembling roughly 175 cookie jars shaped like animals and cartoon characters that later sparked a bidding war at a 1988 Sotheby's auction and sold for $247,830."
+    }
+  },
+  {
     "guid": "7f7fc998-f1eb-11f1-b814-5345eec3d5ff",
     "title": "Fun Facts About Vikings",
     "pubDate": "Mon, 07 Dec 2026 08:10:00 -0000",
