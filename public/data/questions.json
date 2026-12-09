@@ -1,5 +1,37 @@
 [
   {
+    "guid": "441c77e2-f381-11f1-a267-93679e603a32",
+    "title": "Fun Facts About Narwhals",
+    "pubDate": "Wed, 09 Dec 2026 08:10:00 -0000",
+    "durationSec": 844,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/441c77e2-f381-11f1-a267-93679e603a32/image/c568cb9121db3bb0a7632df000490d1e.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9162801126.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-narwhals/id1810507693?i=1000806521233&uo=4",
+    "category": "Animals",
+    "cueSeconds": 165,
+    "question": "What specific purpose or natural pattern is explained in the episode on Narwhals?",
+    "options": [
+      "Camouflaging against large predators in tall grass",
+      "Sensory organ",
+      "Absorbing solar heat to stay warm overnight",
+      "Signaling social rank to rival groups"
+    ],
+    "correctIndex": 1,
+    "explanation": "Growing up to ten feet long in a counterclockwise spiral, a narwhal tusk is packed with millions of microscopic nerve endings that function as a sensory organ, helping the whale detect changes in water temperature, pressure, and salinity. Because the tusk lacks hard outer enamel and adds a new layer of dentine each year like the rings of a tree, scientists can study its chemical markers to trace where a whale traveled and what it ate throughout its life.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "What specific quantity of feet long in is noted in the episode on Narwhals?",
+      "options": [
+        "Single feet long in",
+        "Seventeen feet long in",
+        "Ten feet long in",
+        "Over 400 feet long in"
+      ],
+      "correctIndex": 2,
+      "explanation": "Growing up to ten feet long in a counterclockwise spiral, a narwhal tusk is packed with millions of microscopic nerve endings that function as a sensory organ, helping the whale detect changes in water temperature, pressure, and salinity. Because the tusk lacks hard outer enamel and adds a new layer of dentine each year like the rings of a tree, scientists can study its chemical markers to trace where a whale traveled and what it ate throughout its life."
+    }
+  },
+  {
     "guid": "ad7aa730-f2a6-11f1-a0bb-239e5a04174f",
     "title": "Fun Facts About Andy Warhol",
     "pubDate": "Tue, 08 Dec 2026 08:10:00 -0000",
