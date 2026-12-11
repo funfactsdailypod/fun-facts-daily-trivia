@@ -1,5 +1,37 @@
 [
   {
+    "guid": "f9a47a00-f445-11f1-b641-2f5d7da3261e",
+    "title": "Fun Facts About Human Rights Day",
+    "pubDate": "Thu, 10 Dec 2026 08:10:00 -0000",
+    "durationSec": 864,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/f9a47a00-f445-11f1-b641-2f5d7da3261e/image/b491dec8f5df0ce118c90c09b568a225.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9742433633.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-human-rights-day/id1810507693?i=1000806734282&uo=4",
+    "category": "Animals",
+    "cueSeconds": 165,
+    "question": "In what year did a key historical milestone in human rights day take place?",
+    "options": [
+      "1948",
+      "1924",
+      "1967",
+      "1990"
+    ],
+    "correctIndex": 0,
+    "explanation": "Human Rights Day is observed around the world on December 10 to mark the anniversary of the United Nations adopting the Universal Declaration of Human Rights in Paris in 1948. Approved with 48 yes votes and zero votes against it among the 58 UN member states at the time, the landmark 30-article document affirms the inalienable rights of every person, meaning freedoms that belong to all people simply because they are human and cannot be taken away or transferred.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "Who created or patented the by Serbian designer Predrag Staki?",
+      "options": [
+        "Michael Faraday",
+        "Thomas Edison",
+        "Antoine Lavoisier",
+        "Human Rights Logo"
+      ],
+      "correctIndex": 3,
+      "explanation": "The global movement also shares an open-source emblem, the blue hand-and-bird Human Rights Logo created by Serbian designer Predrag Stakić and chosen from more than 15,000 entries across over 190 countries in 2011. Even though the Nobel Peace Prize is also presented every December 10 in Oslo, that overlap is purely historical coincidence, as the Nobel ceremonies have honored the anniversary of Alfred Nobel's death since 1901, 47 years before the UN adopted the declaration."
+    }
+  },
+  {
     "guid": "441c77e2-f381-11f1-a267-93679e603a32",
     "title": "Fun Facts About Narwhals",
     "pubDate": "Wed, 09 Dec 2026 08:10:00 -0000",
