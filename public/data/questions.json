@@ -1,5 +1,37 @@
 [
   {
+    "guid": "6bb7244e-f509-11f1-a64c-77e677779478",
+    "title": "Fun Facts About the Word \"Cool\"",
+    "pubDate": "Fri, 11 Dec 2026 08:10:00 -0000",
+    "durationSec": 1110,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/6bb7244e-f509-11f1-a64c-77e677779478/image/70d69f66559e2311e937648760a8a863.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9635630278.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-the-word-cool/id1810507693?i=1000806925819&uo=4",
+    "category": "Science",
+    "cueSeconds": 165,
+    "question": "In what year did a key historical milestone in word \"cool\" take place?",
+    "options": [
+      "1726",
+      "1769",
+      "1792",
+      "1750"
+    ],
+    "correctIndex": 3,
+    "explanation": "By the 1300s, English speakers were already using it to describe a calm or detached mood, a quality echoed by the French loanword sangfroid , which literally translates to \"cold blood\" and entered English in 1750 to describe composure under pressure. As early as 1728, dictionaries recorded \"cool\" paired with large sums of money, as in \"a cool million,\" to emphasize a figure stated calmly without exaggeration.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "What specific quantity of kelvin burn dramatically is noted in the episode on Word \"Cool\"?",
+      "options": [
+        "30,000 Kelvin burn dramatically",
+        "Single Kelvin burn dramatically",
+        "Seventeen Kelvin burn dramatically",
+        "Over 400 Kelvin burn dramatically"
+      ],
+      "correctIndex": 0,
+      "explanation": "Physics flips that artistic intuition on its head, however, since higher temperatures on the Kelvin scale emit shorter wavelengths of light, meaning blue flames and blue stars exceeding 30,000 Kelvin burn dramatically hotter than red stars. A similar sensory illusion happens with peppermint, where menthol triggers the TRPM8 protein receptor in sensory nerves to send a cooling signal to the brain without lowering body temperature by a single degree."
+    }
+  },
+  {
     "guid": "f9a47a00-f445-11f1-b641-2f5d7da3261e",
     "title": "Fun Facts About Human Rights Day",
     "pubDate": "Thu, 10 Dec 2026 08:10:00 -0000",
