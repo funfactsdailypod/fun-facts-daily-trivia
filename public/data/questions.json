@@ -1,5 +1,37 @@
 [
   {
+    "guid": "35d6aa70-f761-11f1-bbfa-e3bf516dda63",
+    "title": "Fun Facts About Elf",
+    "pubDate": "Mon, 14 Dec 2026 08:10:00 -0000",
+    "durationSec": 956,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/35d6aa70-f761-11f1-bbfa-e3bf516dda63/image/66a5205655f877a45f381e1d1d2f8603.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML7440814878.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-elf/id1810507693?i=1000807389625&uo=4",
+    "category": "Pop Culture",
+    "cueSeconds": 165,
+    "question": "In what year did a key historical milestone in elf take place?",
+    "options": [
+      "1964",
+      "1940",
+      "1983",
+      "2006"
+    ],
+    "correctIndex": 0,
+    "explanation": "The holiday movie Elf became a modern classic thanks to director Jon Favreau's decision to build the North Pole as a loving pastiche of 1964's Rudolph the Red-Nosed Reindeer . Appropriately for a film famous for Buddy pouring syrup over spaghetti, the word pastiche even traces its roots back to the Italian pasticcio and the Latin word pasta .",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "What specific quantity of frames per movement is noted in the episode on Elf?",
+      "options": [
+        "Single frames per movement",
+        "Seventeen frames per movement",
+        "Over 400 frames per movement",
+        "Two frames per movement"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Los Angeles stop-motion studio the Chiodo Brothers animated Leon the Snowman and the Arctic animals by hand using physical puppets photographed two frames per movement, while A Christmas Story star Peter Billingsley popped in for a cameo as head elf Ming Ming. Behind the scenes, Buddy's department store job was originally planned for Macy's, but store executives objected to an imposter Santa because of their historic ties to Miracle on 34th Street ."
+    }
+  },
+  {
     "guid": "6bb7244e-f509-11f1-a64c-77e677779478",
     "title": "Fun Facts About the Word \"Cool\"",
     "pubDate": "Fri, 11 Dec 2026 08:10:00 -0000",
