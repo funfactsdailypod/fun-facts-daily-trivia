@@ -1,5 +1,37 @@
 [
   {
+    "guid": "df110ea0-f8f6-11f1-a34c-df8fe0a0bb16",
+    "title": "Fun Facts About  Menstruation",
+    "pubDate": "Wed, 16 Dec 2026 08:10:00 -0000",
+    "durationSec": 907,
+    "artworkUrl": "https://megaphone.imgix.net/podcasts/fe3784ae-198b-11f0-91a3-0f6a7cb73d31/image/68ba595ba6ba941c972898366cb62e76.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML2648502901.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "category": "Science",
+    "cueSeconds": 165,
+    "question": "What specific quantity of to three tablespoons is noted in the episode on Menstruation?",
+    "options": [
+      "Single to three tablespoon",
+      "Seventeen to three tablespoons",
+      "Two to three tablespoons",
+      "Over 400 to three tablespoons"
+    ],
+    "correctIndex": 2,
+    "explanation": "Over a lifetime, the average woman goes through about 450 periods, losing roughly two to three tablespoons of blood each month while her uterine lining repairs itself hundreds of times without leaving a scar. Scientists are studying how immune cells called macrophages guide this scarless healing, along with the rare biology of the fewer than two percent of mammal species that menstruate, including primates, certain bats, the elephant shrew, and the Cairo spiny mouse.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "In what year did a key historical milestone in menstruation take place?",
+      "options": [
+        "1959",
+        "2002",
+        "2025",
+        "1983"
+      ],
+      "correctIndex": 3,
+      "explanation": "The history and science of periods also include plenty of surprising milestones, from modern disposable sanitary pads evolving out of World War I wood pulp surgical bandages to NASA engineers famously asking astronaut Sally Ride if 100 tampons would be enough for a six-day space shuttle flight in 1983. Space missions confirmed that periods work the same way in microgravity because uterine contractions move menstrual fluid rather than gravity."
+    }
+  },
+  {
     "guid": "5ce8f816-f829-11f1-923e-4b955165ae2e",
     "title": "Fun Facts About Ice",
     "pubDate": "Tue, 15 Dec 2026 08:10:00 -0000",
