@@ -1,5 +1,37 @@
 [
   {
+    "guid": "5ce8f816-f829-11f1-923e-4b955165ae2e",
+    "title": "Fun Facts About Ice",
+    "pubDate": "Tue, 15 Dec 2026 08:10:00 -0000",
+    "durationSec": 968,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/5ce8f816-f829-11f1-923e-4b955165ae2e/image/8912b9894045b5f5ec84a85384a901c6.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML2740402532.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "category": "Foods",
+    "cueSeconds": 165,
+    "question": "What specific quantity of to five minutes is noted in the episode on Ice?",
+    "options": [
+      "Single to five minute",
+      "Seventeen to five minutes",
+      "Two to five minutes",
+      "Over 400 to five minutes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Stirring a couple tablespoons of salt into a bowl of ice and water triggers freezing point depression, dropping the bath well below freezing and cooling a room-temperature can or bottle in just two to five minutes. If you want to suggest a topic for a future episode, send it to funfactsdailypod@gmail.com and I will do my best.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "Which notable example or milestone is featured in the episode on Ice?",
+      "options": [
+        "The Royal Greenwich Meridian",
+        "The Archimedes Water Screw",
+        "The Antikythera Astrolabe",
+        "Frozen"
+      ],
+      "correctIndex": 3,
+      "explanation": "Frozen water behaves differently from almost every other substance on Earth, expanding by about 9% as its molecules lock into an open six-sided crystal lattice."
+    }
+  },
+  {
     "guid": "35d6aa70-f761-11f1-bbfa-e3bf516dda63",
     "title": "Fun Facts About Elf",
     "pubDate": "Mon, 14 Dec 2026 08:10:00 -0000",
