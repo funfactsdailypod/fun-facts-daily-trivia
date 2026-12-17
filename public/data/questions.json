@@ -1,12 +1,44 @@
 [
   {
+    "guid": "4f89d0a8-f9c0-11f1-adc9-97160734297f",
+    "title": "Fun Facts About Arctic Foxes",
+    "pubDate": "Thu, 17 Dec 2026 08:10:00 -0000",
+    "durationSec": 943,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/4f89d0a8-f9c0-11f1-adc9-97160734297f/image/5c7518e9f566aa7cd42c23e08191daaa.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML2664446647.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-arctic-foxes/id1810507693?i=1000807999305&uo=4",
+    "category": "Animals",
+    "cueSeconds": 165,
+    "question": "Which notable example or milestone is featured in the episode on Arctic Foxes?",
+    "options": [
+      "The Royal Greenwich Meridian",
+      "The Archimedes Water Screw",
+      "The Arctic",
+      "The Antikythera Astrolabe"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Arctic fox ( Vulpes lagopus , a scientific name meaning \"hare-footed\") is a small, hardy member of the dog family built to survive in some of the coldest places on Earth.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "Which notable example or milestone is featured in the episode on Arctic Foxes?",
+      "options": [
+        "The Royal Greenwich Meridian",
+        "The Archimedes Water Screw",
+        "The Antikythera Astrolabe",
+        "Weighing"
+      ],
+      "correctIndex": 3,
+      "explanation": "Weighing only 7 to 11 pounds, these compact animals do not even begin to shiver until temperatures fall below minus 40 degrees, and researchers in the 1950s observed one sitting in minus 112 degrees Fahrenheit (minus 80 degrees Celsius) air for a full hour without its core body temperature dropping."
+    }
+  },
+  {
     "guid": "df110ea0-f8f6-11f1-a34c-df8fe0a0bb16",
     "title": "Fun Facts About  Menstruation",
     "pubDate": "Wed, 16 Dec 2026 08:10:00 -0000",
     "durationSec": 907,
     "artworkUrl": "https://megaphone.imgix.net/podcasts/fe3784ae-198b-11f0-91a3-0f6a7cb73d31/image/68ba595ba6ba941c972898366cb62e76.png?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress",
     "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML2648502901.mp3",
-    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-menstruation/id1810507693?i=1000807798936&uo=4",
     "category": "Science",
     "cueSeconds": 165,
     "question": "What specific quantity of to three tablespoons is noted in the episode on Menstruation?",
