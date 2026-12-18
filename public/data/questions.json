@@ -1,5 +1,37 @@
 [
   {
+    "guid": "a1aaf0bc-fa86-11f1-9603-9b5a8e9a1c11",
+    "title": "Fun Facts About Gum",
+    "pubDate": "Fri, 18 Dec 2026 08:10:00 -0000",
+    "durationSec": 917,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/a1aaf0bc-fa86-11f1-9603-9b5a8e9a1c11/image/ff08c0817590cd1db4d2b9b0e4958301.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3161101551.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-gum/id1810507693?i=1000808182163&uo=4",
+    "category": "Foods",
+    "cueSeconds": 165,
+    "question": "Where is Gum located?",
+    "options": [
+      "Reykjavik, Iceland",
+      "Geneva, Switzerland",
+      "Chios",
+      "Baffin Island, Canada"
+    ],
+    "correctIndex": 2,
+    "explanation": "Millennia later, ancient Greeks and Romans chewed pine-scented mastic resin from the island of Chios to freshen their breath and settle their stomachs, a habit tied to the roots of the scientific word for chewing, masticate. Modern chewing gum began by accident in 1869 when New York inventor Thomas Adams failed to turn Mexican chicle sap into a rubber substitute and sold it as unflavored gum instead, eventually introducing flavored stick gum and America's first coin-operated vending machines in 1888.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "In what year did a key historical milestone in gum take place?",
+      "options": [
+        "1845",
+        "1869",
+        "1888",
+        "1911"
+      ],
+      "correctIndex": 1,
+      "explanation": "Modern chewing gum began by accident in 1869 when New York inventor Thomas Adams failed to turn Mexican chicle sap into a rubber substitute and sold it as unflavored gum instead, eventually introducing flavored stick gum and America's first coin-operated vending machines in 1888. In 1928, Fleer Chewing Gum Company accountant Walter Diemer invented Dubble Bubble, and pink became the iconic color of bubble gum simply because it was the only food coloring available in large enough quantity at the factory."
+    }
+  },
+  {
     "guid": "4f89d0a8-f9c0-11f1-adc9-97160734297f",
     "title": "Fun Facts About Arctic Foxes",
     "pubDate": "Thu, 17 Dec 2026 08:10:00 -0000",
