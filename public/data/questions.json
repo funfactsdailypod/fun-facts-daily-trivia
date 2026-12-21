@@ -1,5 +1,37 @@
 [
   {
+    "guid": "e349bed2-fcd8-11f1-be6e-e76469d68817",
+    "title": "Fun Facts About the Winter Solstice",
+    "pubDate": "Mon, 21 Dec 2026 08:10:00 -0000",
+    "durationSec": 1082,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/e349bed2-fcd8-11f1-be6e-e76469d68817/image/283aaefc7f84fa7208948ce5a08bb02b.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML6567070106.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-the-winter-solstice/id1810507693?i=1000808638247&uo=4",
+    "category": "History",
+    "cueSeconds": 165,
+    "question": "What specific quantity of weeks earlier is noted in the episode on Winter Solstice?",
+    "options": [
+      "Single weeks earlier",
+      "Seventeen weeks earlier",
+      "Two weeks earlier",
+      "Over 400 weeks earlier"
+    ],
+    "correctIndex": 2,
+    "explanation": "Even though December 21 brings the fewest total hours of daylight, the earliest sunset actually happens about two weeks earlier, and the latest sunrise does not arrive until early January due to a mismatch between our 24-hour clocks and solar noon known as the equation of time. Earth is also closer to the sun during northern winter than in summer, reaching perihelion in early January and moving faster along its elliptical orbit, which makes astronomical winter the shortest season of the year at roughly 89 days.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "What specific quantity of stone tunnel is noted in the episode on Winter Solstice?",
+      "options": [
+        "Single stone tunnel",
+        "Seventeen stone tunnel",
+        "Over 400 stone tunnel",
+        "62-foot stone tunnel"
+      ],
+      "correctIndex": 3,
+      "explanation": "In Ireland, the 5,200-year-old Neolithic monument at Newgrange was engineered with a narrow roof box that directs a beam of solstice sunrise light down a 62-foot stone tunnel, while Stonehenge aligns with the midwinter sunset and served as a gathering point for ancient midwinter feasts. Global solstice customs also include Scandinavian Yule logs, Iran's Shab-e Yalda celebrations, and Japan's Toji tradition of soaking in hot yuzu citrus baths to fend off winter colds, a ritual that even inspired winter yuzu baths for capybaras at Japan's Izu Shaboten Zoo."
+    }
+  },
+  {
     "guid": "a1aaf0bc-fa86-11f1-9603-9b5a8e9a1c11",
     "title": "Fun Facts About Gum",
     "pubDate": "Fri, 18 Dec 2026 08:10:00 -0000",
