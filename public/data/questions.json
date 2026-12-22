@@ -1,5 +1,37 @@
 [
   {
+    "guid": "18361564-fdba-11f1-86f6-0b29ed413e04",
+    "title": "Fun Facts About Star-Nosed Moles",
+    "pubDate": "Tue, 22 Dec 2026 08:10:00 -0000",
+    "durationSec": 878,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/18361564-fdba-11f1-86f6-0b29ed413e04/image/4a3d468c175dcf494e8cf7ef847ae1dc.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML1105567647.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-star-nosed-moles/id1810507693?i=1000808820901&uo=4",
+    "category": "Animals",
+    "cueSeconds": 165,
+    "question": "What specific quantity of microscopic is noted in the episode on Star-Nosed Moles?",
+    "options": [
+      "25,000 microscopic",
+      "Single microscopic",
+      "Seventeen microscopic",
+      "Over 400 microscopic"
+    ],
+    "correctIndex": 0,
+    "explanation": "Those fleshy rays hold 25,000 microscopic, dome-shaped touch receptors called Eimer's organs, wired to more than 100,000 nerve fibers. That packs nearly six times the sensory wiring of a human hand onto a nose smaller than a fingertip.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "What specific quantity of mammals known to is noted in the episode on Star-Nosed Moles?",
+      "options": [
+        "Single mammals known to",
+        "Seventeen mammals known to",
+        "Over 400 mammals known to",
+        "Two mammals known to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Along with a species of water shrew, it is one of only two mammals known to smell underwater, exhaling tiny air bubbles onto underwater scent trails and sucking them back into its nostrils five to ten times per second to capture odor molecules without inhaling water. Star-nosed moles do not hibernate, staying active year-round and diving beneath winter ice to hunt earthworms, insect larvae, crustaceans, and small fish with a mouthful of 44 teeth."
+    }
+  },
+  {
     "guid": "e349bed2-fcd8-11f1-be6e-e76469d68817",
     "title": "Fun Facts About the Winter Solstice",
     "pubDate": "Mon, 21 Dec 2026 08:10:00 -0000",
