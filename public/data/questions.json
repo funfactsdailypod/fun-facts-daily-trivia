@@ -1,5 +1,37 @@
 [
   {
+    "guid": "c2c87aee-fe69-11f1-a097-ab70b9795eed",
+    "title": "Fun Facts About Coca-Cola",
+    "pubDate": "Wed, 23 Dec 2026 08:10:00 -0000",
+    "durationSec": 1181,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/c2c87aee-fe69-11f1-a097-ab70b9795eed/image/e771616b34b7c858809b5598dfbfe1a0.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML1234198497.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-coca-cola/id1810507693?i=1000809017940&uo=4",
+    "category": "Foods",
+    "cueSeconds": 165,
+    "question": "In what year did a key historical milestone in coca-cola take place?",
+    "options": [
+      "1862",
+      "1905",
+      "1928",
+      "1886"
+    ],
+    "correctIndex": 3,
+    "explanation": "Coca-Cola began in Atlanta in 1886 when pharmacist John S. Pemberton replaced the wine in his original patent medicine tonic with carbonated water and sugar following local temperance laws.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "What specific quantity of to five minutes is noted in the episode on Coca-Cola?",
+      "options": [
+        "Three to five minutes",
+        "Single to five minute",
+        "Seventeen to five minutes",
+        "Over 400 to five minutes"
+      ],
+      "correctIndex": 0,
+      "explanation": "When you want to chill a warm can quickly without watering it down, spinning it in a bowl of ice, cold water, and salt lowers the water's freezing point and gets the drink ice cold in just three to five minutes. To be clear, while different brands were mentioned in the episode, I have no affiliation with Coca-Cola, Pepsi, McDonald's or any other companies I might have mentioned."
+    }
+  },
+  {
     "guid": "18361564-fdba-11f1-86f6-0b29ed413e04",
     "title": "Fun Facts About Star-Nosed Moles",
     "pubDate": "Tue, 22 Dec 2026 08:10:00 -0000",
