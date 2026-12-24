@@ -1,5 +1,37 @@
 [
   {
+    "guid": "2f27da80-ff4c-11f1-a251-5b893de7d500",
+    "title": "Fun Facts About Blizzards",
+    "pubDate": "Thu, 24 Dec 2026 08:10:00 -0000",
+    "durationSec": 936,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/2f27da80-ff4c-11f1-a251-5b893de7d500/image/0e357d011616839fbdb1f04518164434.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML1912398035.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-blizzards/id1810507693?i=1000809210818&uo=4",
+    "category": "Geography",
+    "cueSeconds": 165,
+    "question": "What specific quantity of hours or more is noted in the episode on Blizzards?",
+    "options": [
+      "Single hours or more",
+      "Seventeen hours or more",
+      "Three hours or more",
+      "Over 400 hours or more"
+    ],
+    "correctIndex": 2,
+    "explanation": "A blizzard has sustained winds or frequent gusts of at least 35 miles per hour and falling or blowing snow that reduces visibility to a quarter mile or less for three hours or more, meaning a ground blizzard can strike even under bright, sunny skies. Severe winter storms are often blamed on inclement weather, a word rooted in the Latin term for unmerciful that originally described harsh people in the early 1600s before shifting to unforgiving weather decades later.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "In what year did a key historical milestone in blizzards take place?",
+      "options": [
+        "1846",
+        "1889",
+        "1912",
+        "1870"
+      ],
+      "correctIndex": 3,
+      "explanation": "The word blizzard followed its own surprising path, beginning as a nineteenth-century American term for a sharp punch or burst of gunfire until an Iowa newspaper applied it to a fierce snowstorm in 1870. Winter storms have reshaped cities, soundscapes, and even our understanding of other planets."
+    }
+  },
+  {
     "guid": "c2c87aee-fe69-11f1-a097-ab70b9795eed",
     "title": "Fun Facts About Coca-Cola",
     "pubDate": "Wed, 23 Dec 2026 08:10:00 -0000",
