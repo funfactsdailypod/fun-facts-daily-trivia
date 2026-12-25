@@ -1,5 +1,37 @@
 [
   {
+    "guid": "d62855fe-001d-11f2-b1f8-6b1069543da8",
+    "title": "Fun Facts About Bethlehem",
+    "pubDate": "Fri, 25 Dec 2026 08:10:00 -0000",
+    "durationSec": 1056,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/d62855fe-001d-11f2-b1f8-6b1069543da8/image/09833357f4e1827f26f8bda34ee8c9ff.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8885801837.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-bethlehem/id1810507693?i=1000809359128&uo=4",
+    "category": "History",
+    "cueSeconds": 165,
+    "question": "What specific quantity of separate dates is noted in the episode on Bethlehem?",
+    "options": [
+      "Single separate date",
+      "Seventeen separate dates",
+      "Over 400 separate dates",
+      "Three separate dates"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because different Christian traditions follow distinct calendars, the city stretches Christmas across nearly a full month on three separate dates: December 25 for Western churches on the Gregorian calendar, January 7 for Greek, Coptic, and Syrian Orthodox communities using the Julian calendar, and January 19 for Armenian Apostolic Christians. At the center of these celebrations stands the Church of the Nativity, a UNESCO World Heritage site rebuilt by Byzantine Emperor Justinian I in the sixth century and famous for its four-foot-tall Door of Humility.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "In what year did a key historical milestone in bethlehem take place?",
+      "options": [
+        "1823",
+        "1866",
+        "1847",
+        "1889"
+      ],
+      "correctIndex": 2,
+      "explanation": "The church itself holds layers of surprising world history, from a mosaic of the three Magi in Persian dress that is widely credited with convincing Persian commanders to spare the building in 614 CE, to the 1847 theft of a 14-pointed silver star from the grotto floor that helped trigger the diplomatic crisis behind the Crimean War. Modern renovations that began in 2013 revealed even more secrets, including a hidden 12th-century golden angel mosaic crafted from angled gold, silver, and mother-of-pearl tesserae, along with a Byzantine baptismal font concealed inside a larger stone basin."
+    }
+  },
+  {
     "guid": "2f27da80-ff4c-11f1-a251-5b893de7d500",
     "title": "Fun Facts About Blizzards",
     "pubDate": "Thu, 24 Dec 2026 08:10:00 -0000",
