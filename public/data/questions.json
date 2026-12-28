@@ -1,5 +1,37 @@
 [
   {
+    "guid": "b6f1d17e-0270-11f2-85ba-1341e1ff4caa",
+    "title": "Fun Facts About Cuttlefish",
+    "pubDate": "Mon, 28 Dec 2026 08:10:00 -0000",
+    "durationSec": 1094,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/b6f1d17e-0270-11f2-85ba-1341e1ff4caa/image/4a50e6af8afabb3d04caaf07ad341ce4.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML5208214777.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "category": "Animals",
+    "cueSeconds": 165,
+    "question": "What surprising item is used to regulate or power the mechanism in Cuttlefish?",
+    "options": [
+      "Weighted brass marbles",
+      "Liquid mercury drops",
+      "Three hearts and copper-based",
+      "Pure quartz pebbles"
+    ],
+    "correctIndex": 2,
+    "explanation": "They also have a closed circulatory system powered by three hearts and copper-based hemocyanin, which gives them distinctive blue-green blood. Beyond their skin and internal biology, cuttlefish possess some of the sharpest eyes and cleverest minds in the ocean.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "What specific quantity of hearts and copper is noted in the episode on Cuttlefish?",
+      "options": [
+        "Single hearts and copper",
+        "Seventeen hearts and copper",
+        "Over 400 hearts and copper",
+        "Three hearts and copper"
+      ],
+      "correctIndex": 3,
+      "explanation": "They also have a closed circulatory system powered by three hearts and copper-based hemocyanin, which gives them distinctive blue-green blood. Beyond their skin and internal biology, cuttlefish possess some of the sharpest eyes and cleverest minds in the ocean."
+    }
+  },
+  {
     "guid": "d62855fe-001d-11f2-b1f8-6b1069543da8",
     "title": "Fun Facts About Bethlehem",
     "pubDate": "Fri, 25 Dec 2026 08:10:00 -0000",
