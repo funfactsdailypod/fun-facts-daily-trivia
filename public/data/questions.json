@@ -1,12 +1,44 @@
 [
   {
+    "guid": "b338275e-0333-11f2-b0f9-6ffa0ccbc9cc",
+    "title": "Fun Facts About Cinnamon Rolls",
+    "pubDate": "Tue, 29 Dec 2026 08:10:00 -0000",
+    "durationSec": 940,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/b338275e-0333-11f2-b0f9-6ffa0ccbc9cc/image/8845e9990da0990d7d612762ae465c1d.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML3357135400.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "category": "Foods",
+    "cueSeconds": 165,
+    "question": "What specific quantity of million buns in is noted in the episode on Cinnamon Rolls?",
+    "options": [
+      "Single million buns in",
+      "Nine million buns in",
+      "Seventeen million buns in",
+      "Over 400 million buns in"
+    ],
+    "correctIndex": 1,
+    "explanation": "The pastry even has its own holiday on October 4, when Sweden celebrates Kanelbullens dag (Cinnamon Bun Day) by eating roughly nine million buns in a single day, a tradition that later inspired National Cinnamon Roll Day in the United States. Behind that signature flavor is cassia cinnamon, which packs 70 to 90 percent cinnamaldehyde for a bolder kick than milder Ceylon cinnamon from Sri Lanka, a luxury spice once so closely guarded that ancient Arab traders claimed giant birds built cinnamon nests on unreachable cliffs to keep competitors away.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "In what year did a key historical milestone in cinnamon rolls take place?",
+      "options": [
+        "1961",
+        "2004",
+        "1985",
+        "2027"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since opening its first location outside Seattle in 1985, Cinnabon has drawn shoppers in by placing ovens near the front of indoor mall and airport counters and baking fresh trays of high-oil Makara cinnamon rolls at least every 30 minutes so warm indoor air carries the aroma down the walkways. Baking on an even bigger scale made history in 2018, when a team of 100 people at Wolferman's in Medford, Oregon spent 11 hours creating the Guinness World Record cinnamon roll, weighing 1,149.7 pounds in a custom stainless steel pan heated by propane burners."
+    }
+  },
+  {
     "guid": "b6f1d17e-0270-11f2-85ba-1341e1ff4caa",
     "title": "Fun Facts About Cuttlefish",
     "pubDate": "Mon, 28 Dec 2026 08:10:00 -0000",
     "durationSec": 1094,
     "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/b6f1d17e-0270-11f2-85ba-1341e1ff4caa/image/4a50e6af8afabb3d04caaf07ad341ce4.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
     "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML5208214777.mp3",
-    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-daily/id1810507693",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-cuttlefish/id1810507693?i=1000809742046&uo=4",
     "category": "Animals",
     "cueSeconds": 165,
     "question": "What surprising item is used to regulate or power the mechanism in Cuttlefish?",
