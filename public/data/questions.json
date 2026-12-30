@@ -1,5 +1,37 @@
 [
   {
+    "guid": "41b1ecf0-0400-11f2-a1e7-7791c583c71f",
+    "title": "Fun Facts About Roads",
+    "pubDate": "Wed, 30 Dec 2026 08:10:00 -0000",
+    "durationSec": 898,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/41b1ecf0-0400-11f2-a1e7-7791c583c71f/image/f1e94df0820e82f258256f3901cafd5a.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML9039465296.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-roads/id1810507693?i=1000810085751&uo=4",
+    "category": "Science",
+    "cueSeconds": 165,
+    "question": "In what year did a key historical milestone in roads take place?",
+    "options": [
+      "1792",
+      "1835",
+      "1858",
+      "1816"
+    ],
+    "correctIndex": 3,
+    "explanation": "Modern road construction also owes much to Scottish engineer John Loudon McAdam, whose 1816 macadam method compacted layers of small, angular crushed stones without a liquid binder, eventually inspiring English county surveyor Edgar Purnell Hooley to coat crushed stone with tar and trademark Tarmac in 1903. Today, road maintenance has even become a surprising leader in sustainability, with asphalt pavement ranking as the most recycled material in the United States at a 99% reuse rate.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "What specific quantity of miles across is noted in the episode on Roads?",
+      "options": [
+        "Single miles acros",
+        "Seventeen miles across",
+        "19,000 miles across",
+        "Over 400 miles across"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Pan-American Highway stretches about 19,000 miles across 14 mainland countries from Prudhoe Bay, Alaska to Ushuaia, Argentina, interrupted only by the Darién Gap, a roadless 60-mile expanse of dense jungle and marshland. Nighttime driving became far safer after Percy Shaw patented Cat's Eyes reflective road studs in 1934, an invention that grew into a global standard during World War II blackouts when drivers had to dim their headlights."
+    }
+  },
+  {
     "guid": "b338275e-0333-11f2-b0f9-6ffa0ccbc9cc",
     "title": "Fun Facts About Cinnamon Rolls",
     "pubDate": "Tue, 29 Dec 2026 08:10:00 -0000",
