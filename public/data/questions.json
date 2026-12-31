@@ -1,5 +1,37 @@
 [
   {
+    "guid": "9807c674-04cd-11f2-9a9a-67a982b95e6e",
+    "title": "Fun Facts About Trivial Pursuit",
+    "pubDate": "Thu, 31 Dec 2026 08:10:00 -0000",
+    "durationSec": 947,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/9807c674-04cd-11f2-9a9a-67a982b95e6e/image/043533b476717345ca73769ad9c17ed9.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8213528915.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-trivial-pursuit/id1810507693?i=1000810254966&uo=4",
+    "category": "History",
+    "cueSeconds": 165,
+    "question": "In what year did a key historical milestone in trivial pursuit take place?",
+    "options": [
+      "1955",
+      "1979",
+      "1998",
+      "2021"
+    ],
+    "correctIndex": 1,
+    "explanation": "Trivial Pursuit began on December 15, 1979, when Canadian journalists Chris Haney and Scott Abbott sat down for a game of Scrabble in Montreal and discovered several tiles were missing. Within 45 minutes, the pair sketched out a wheel-shaped board game featuring six spokes and six question categories, later forming the company Horn Abbot with Haney's brother John and friend Edward Werner.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "What specific quantity of spokes and six is noted in the episode on Trivial Pursuit?",
+      "options": [
+        "Single spokes and six",
+        "Seventeen spokes and six",
+        "Six spokes and six",
+        "Over 400 spokes and six"
+      ],
+      "correctIndex": 2,
+      "explanation": "Within 45 minutes, the pair sketched out a wheel-shaped board game featuring six spokes and six question categories, later forming the company Horn Abbot with Haney's brother John and friend Edward Werner. While the basic rules came together quickly, writing and fact-checking the first 6,000 questions across geography, entertainment, history, art and literature, science and nature, and sports and leisure took two years, including a winter Haney spent researching in the coastal town of Nerja, Spain."
+    }
+  },
+  {
     "guid": "41b1ecf0-0400-11f2-a1e7-7791c583c71f",
     "title": "Fun Facts About Roads",
     "pubDate": "Wed, 30 Dec 2026 08:10:00 -0000",
