@@ -1,5 +1,37 @@
 [
   {
+    "guid": "0d510708-059e-11f2-a65d-5f6eb6c9d7b7",
+    "title": "Fun Facts About Snoopy",
+    "pubDate": "Fri, 01 Jan 2027 08:10:00 -0000",
+    "durationSec": 937,
+    "artworkUrl": "https://megaphone-images.spotifycdn.com/podcasts/0d510708-059e-11f2-a65d-5f6eb6c9d7b7/image/79854292b76858727b0ab1f131c743e8.png?max-w=600&max-h=600&fit=crop&auto=format,compress",
+    "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML4529744776.mp3",
+    "appleUrl": "https://podcasts.apple.com/us/podcast/fun-facts-about-snoopy/id1810507693?i=1000810400885&uo=4",
+    "category": "Pop Culture",
+    "cueSeconds": 165,
+    "question": "In what year did a key historical milestone in snoopy take place?",
+    "options": [
+      "1926",
+      "1950",
+      "1969",
+      "1992"
+    ],
+    "correctIndex": 1,
+    "explanation": "Created by cartoonist Charles Schulz for the Peanuts comic strip, Snoopy made his debut on October 4, 1950, as an unnamed puppy walking on all fours. Schulz originally planned to call him Sniffy before choosing the name Snoopy, drawing inspiration from his real childhood dog, Spike.",
+    "vaultBonus": {
+      "cueSeconds": 480,
+      "question": "What specific quantity of hand is noted in the episode on Snoopy?",
+      "options": [
+        "Single hand",
+        "Seventeen hand",
+        "17,897 hand",
+        "Over 400 hand"
+      ],
+      "correctIndex": 2,
+      "explanation": "From typing novels atop his doghouse using the famous opening line \"It was a dark and stormy night,\" borrowed from Edward Bulwer-Lytton's book Paul Clifford , to hanging works by Vincent van Gogh and Andrew Wyeth inside his surprisingly roomy doghouse, Snoopy's lively personality helped anchor nearly 50 years and 17,897 hand-drawn Peanuts comic strips. Snoopy's lasting impact even reaches beyond the comics page and into NASA spaceflight history."
+    }
+  },
+  {
     "guid": "9807c674-04cd-11f2-9a9a-67a982b95e6e",
     "title": "Fun Facts About Trivial Pursuit",
     "pubDate": "Thu, 31 Dec 2026 08:10:00 -0000",
